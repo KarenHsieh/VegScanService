@@ -114,7 +114,6 @@ export default function ImageUploader({ onImageSelected, disabled }: ImageUpload
           ref={inputRef}
           type="file"
           accept="image/jpeg,image/png,image/webp"
-          capture="environment"
           onChange={handleFileChange}
           disabled={disabled}
           className="hidden"
